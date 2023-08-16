@@ -66,3 +66,20 @@ Voici les étapes pour créer un profil :
 Ensuite, le bouton correspondant à votre profil devrait changer de nom.
 
 Note : si aucun nom n'est renseigné, votre profil sera enregistré, mais avec le nom qu'il avait à la base.
+
+
+### Lancement Minecraft 1-Clic <sup> MSM version 1.1+ </sup>
+
+Il est possible de lancer le launcher Minecraft via le bouton de lancement Minecraft. Par défaut, l'outil recherche le launcher dans les dossiers par défaut. Si cela ne fonctionne pas, un message d'erreur s'affiche. Dans ce cas, vous devrez localiser le fichier .exe du launcher Minecraft via le menu contextuel. Si vous utilisez la version Microsoft Store du launcher, malheureusement, un message d'erreur apparaîtra. Cliquez alors sur le bouton à droite du bouton de lancement de Minecraft et collez le chemin de Minecraft. Cette manipulation ne sera nécessaire qu'une seule fois.
+
+### Shader Manager <sup> MSM version 1.1+ </sup>
+
+Le Shader Manager permet de mettre à jour vos packs de shaders préférés. Il s'agit d'une sélection de shaders qui sera mise à jour progressivement. Le fait que les shaders soient renommés uniquement avec leurs noms et sans leur version vous permet de conserver vos paramètres de shader malgré les mises à jour. La sélection des shaders supportés n'est pas définitive et est susceptible d'évoluer. Si vous souhaitez proposer votre propre shader ou un autre que vous aimeriez voir dans le Shader Manager : [Soumettez une Issue](https://github.com/MythMega/mysurvivalmods/issues/new)
+
+### Ressource Pack Manager <sup> MSM version 1.2+ </sup>
+
+Le Ressource Pack Manager permet de mettre à jour vos packs de ressources préférés. Il s'agit d'une sélection de packs de ressources qui sera mise à jour progressivement. La sélection des packs de ressources supportés n'est pas définitive et est susceptible d'évoluer. Si vous souhaitez proposer votre propre pack de ressources ou un autre que vous aimeriez voir dans le Ressource Pack Manager : [Soumettez une Issue](https://github.com/MythMega/mysurvivalmods/issues/new)
+
+### Minecraft Version Switcher <sup> MSM version 1.2+ </sup>
+
+Le Minecraft Version Switcher est un nouveau contrôle en haut de la fenêtre du Manager qui vous permet de changer la version de vos mods Minecraft installés. Tout cela sans perdre vos profils. Notez que nous ne garantissons pas la compatibilité avec des versions trop anciennes de Minecraft.
