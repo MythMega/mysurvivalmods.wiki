@@ -6,3 +6,8 @@
 * [Português](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Portuguese)
 * [عرب](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Arabian)
 * [Русский](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Russian)
+* [日本語](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Japanese)
+* [Tagalog](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Tagalog)
+* [한국어](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Korean)
+* [हिन्दी](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Hindi)
+* [বাংলা](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Bengali)
