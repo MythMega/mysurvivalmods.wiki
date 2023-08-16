@@ -1,56 +1,85 @@
-## Instalación
+## Установка
 
-### Compatibilidad
 
-MSM es compatible **solo con Windows** en este momento. Si hay suficiente demanda, se considerará una versión compatible con Mac y Linux.
+### Совместимость
 
-### Descarga
+На данный момент MSM совместим **только с Windows**. Если появится спрос, возможно, будет рассмотрена версия, совместимая с Mac и Linux.
 
-Para descargar el archivo ejecutable, visita [esta página](https://github.com/MythMega/mysurvivalmods/releases). Asegúrate de descargar siempre la última versión disponible.
 
-### Instalación
+### Загрузка
 
-Para instalar la herramienta, debes colocarla en la carpeta "mods" dentro del directorio .minecraft (normalmente ubicado en C:\Users\{tu nombre}\AppData\Roaming\.minecraft\mods\). Se recomienda colocarla en una carpeta "mods" **completamente vacía**.
+Для загрузки исполняемого файла перейдите на [эту страницу](https://github.com/MythMega/mysurvivalmods/releases).
+Обязательно выбирайте самую последнюю версию.
 
-## Uso
 
-### Descripción general
+### Установка
 
-![Descripción de la aplicación](https://i.ibb.co/DfdrNkW/temp.png)
+Для установки инструмента поместите его в папку "mods" внутри папки .minecraft (обычно C:\Пользователи\{ваше имя}\AppData\Roaming\.minecraft\mods\). Рекомендую разместить его в полностью **пустой папке mods**.
 
-Como puedes ver, la aplicación se divide en 5 secciones:
 
-• Menú contextual
+## Использование
 
-Aquí puedes salir de la aplicación, gestionar perfiles, obtener información o cambiar el tema.
 
-• Mods
+### Обзор
 
-Al principio, hay una lista de tipos de mods/mods junto con una casilla de verificación. Puedes hacer clic en el nombre de un grupo de mods (por ejemplo, Litematica) para obtener información sobre su impacto en el rendimiento. También hay dos botones: "Activar todo" y "Desactivar todo" que seleccionan o deseleccionan todas las casillas de verificación. Sin embargo, estos botones no aplican los cambios. Para hacerlo, haz clic en "Ejecutar" para que la selección de casillas de verificación tenga efecto en el próximo inicio del juego.
+![Описание приложения](https://i.ibb.co/DfdrNkW/temp.png)
 
-• Lista de idiomas
+Как видите, приложение разделено на 5 разделов:
 
-Aquí puedes cambiar rápidamente el idioma de la aplicación. No se requieren más modificaciones.
+• Контекстное меню.
 
-• Sistema
+Это позволяет вам выйти, управлять профилями, получить информацию или изменить тему.
 
-Aquí encontrarás algunos botones útiles, como "Instalar Fabric", necesario para los mods.
+• Моды.
 
-• Perfiles rápidos
+Сначала идет список типов модов / модов с флажком. Вы можете кликнуть на название группы модов (например, Litematica) и получить информацию о влиянии на производительность, если вы используете этот мод. Затем идут две кнопки: "Включить все" и "Выключить все". Они будут ставить или убирать все флажки. Однако изменения не будут сразу внесены. Для этого вам нужно будет нажать на кнопку "Выполнить", чтобы ваш выбор флажков вступил в силу при следующем запуске игры.
 
-Esta sección te permite cambiar rápidamente entre perfiles con diferentes configuraciones de mods activados o desactivados.
+• Список языков.
 
-### Primer uso
+Основные языковые настройки приложения. Никакие другие изменения не требуются.
 
-Para el primer uso, necesitarás los archivos del sistema y los mods. Algunos archivos del sistema se crearán automáticamente si no existen en el directorio, mientras que otros se descargarán. Para comenzar a usar la aplicación, debes "Actualizar/Descargar los mods" utilizando el botón correspondiente en la sección "Sistema". De forma predeterminada, **todos** los mods están activados.
+• Система.
 
-### Perfiles
+Здесь находятся несколько очень полезных кнопок, таких как "Установить Fabric", необходимая для некоторых модов.
 
-Para usar perfiles, primero debes crearlos. Aquí tienes los pasos para crear un perfil:
-• 1) Activa/Selecciona las categorías de mods que deseas incluir en el perfil.
-• 2) Ingresa un nombre para tu perfil en el campo al comienzo de la sección "Perfiles rápidos".
-• 3) Guarda el perfil yendo al menú contextual, seleccionando "Perfil", luego "Guardar perfil" y eligiendo el nombre de tu perfil.
+• Быстрые профили.
 
-Luego, el botón correspondiente a tu perfil debería cambiar de nombre.
+Этот раздел позволяет вам, после создания профилей, быстро менять настройки активированных или неактивированных модов.
 
-Nota: Si no se proporciona un nombre, el perfil se guardará con el nombre original.
+
+### Первое использование
+
+Перед первым использованием вам потребуются системные файлы и моды.
+Некоторые системные файлы создаются автоматически, если их нет в папке, другие будут загружены.
+Для начала использования приложения вам нужно будет "Обновить / загрузить моды" через соответствующую кнопку в разделе "Система".
+По умолчанию **все** моды активированы.
+
+### Профили
+
+Для использования профилей вам сначала нужно их создать.
+Вот шаги для создания профиля:
+• 1) Активируйте / поставьте флажок категорий модов, которые вы хотите активировать в своем профиле
+• 2) Дайте имя своему профилю в поле в начале раздела "Быстрые профили"
+• 3) Сохраните свой профиль, перейдя в контекстное меню, затем Профиль ► Сохранить профиль ► (ваш профиль)
+
+Затем соответствующая кнопка для вашего профиля должна измениться.
+
+Примечание: если имя не указано, профиль будет сохранен с исходным именем.
+
+### Запуск Minecraft 1-Клик <sup> Версия MSM 1.1+ </sup>
+
+Через кнопку запуска Minecraft можно запустить лаунчер Minecraft. По умолчанию инструмент ищет лаунчер в стандартных папках. Если это не сработает, появится сообщение об ошибке. В таком случае вам нужно будет найти файл .exe лаунчера Minecraft через контекстное меню. Если вы используете версию Microsoft Store лаунчера, к сожалению, появится сообщение об ошибке. Тогда нажмите на кнопку справа от кнопки запуска Minecraft и вставьте путь к Minecraft. Эта манипуляция потребуется только один раз.
+
+### Менеджер шейдеров <sup> Версия MSM 1.1+ </sup>
+
+Менеджер шейдеров позволяет обновлять ваши избранные пакеты шейдеров. Это выбор шейдеров, который будет обновляться постепенно. Факт того, что шейдеры переименованы только с их названиями и без версии, позволяет сохранить ваши настройки шейдеров даже после обновлений. Выбор поддерживаемых шейдеров не окончательный и может меняться. Если вы хотите предложить свой собственный шейдер или другой, который вы хотели бы видеть в Менеджере шейдеров: [Подайте запрос](https
+
+://github.com/MythMega/mysurvivalmods/issues/new)
+
+### Менеджер ресурс-паков <sup> Версия MSM 1.2+ </sup>
+
+Менеджер ресурс-паков позволяет обновлять ваши избранные ресурс-паки. Это выбор ресурс-паков, который будет обновляться постепенно. Выбор поддерживаемых ресурс-паков не окончательный и может меняться. Если вы хотите предложить свой собственный ресурс-пак или другой, который вы хотели бы видеть в Менеджере ресурс-паков: [Подайте запрос](https://github.com/MythMega/mysurvivalmods/issues/new)
+
+### Переключатель версий Minecraft <sup> Версия MSM 1.2+ </sup>
+
+Переключатель версий Minecraft - это новый контроль в верхней части окна Менеджера, который позволяет изменять версию ваших установленных модов Minecraft. Все это без потери ваших профилей. Обратите внимание, что мы не гарантируем совместимость с слишком старыми версиями Minecraft.
