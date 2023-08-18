@@ -13,3 +13,4 @@
 * [বাংলা](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Bengali)
 * [Türk](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Turkish)
 * [ภาษาไทย](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Thai)
+* [Indonesia](https://github.com/MythMega/mysurvivalmods/wiki/MSM-%E2%80%90-Indonesian)
